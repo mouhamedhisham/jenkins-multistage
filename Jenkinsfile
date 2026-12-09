@@ -25,7 +25,8 @@ pipeline {
                     } else if (branch == 'staging') {
                         env.HOST_PORT = '5002'
                     } else if (branch == 'prod') {
-                        env.HOST_PORT = '5000'
+                        env.HOST_PORT = '5003
+                        '
                     } else {
                         error "Branch '${branch}' is not supported (use dev / staging / prod)"
                     }
